@@ -15,7 +15,8 @@ Represents a community garden entity.
 #### UserCommunityGarden
 Tracks user participation in community gardens.
 - **Attributes:**
-  - `id`, `role`, `dateJoined`
+  - `id`: Unique identifier.
+  - `role`, `dateJoined`
   - `status`, `contributionHours`, `feedback`
   - `user`, `communityGarden`
 
