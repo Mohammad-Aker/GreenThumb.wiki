@@ -30,20 +30,20 @@ Represents a volunteer activity associated with an event.
 #### EventService
 Handles business logic for events.
 - **Methods:**
-  - `getAllEvents()`: Retrieves all events.
-  - `getEventById(Long id)`: Retrieves an event by ID.
-  - `createEvent(Events event)`: Creates a new event.
-  - `deleteEvent(Long id)`: Deletes an event by ID.
-  - `createEvent(Events event, String userEmail, Long partnerId)`: Creates a new event with user validation.
+  - `getAllEvents()`.
+  - `getEventById(Long id)`.
+  - `createEvent(Events event)`.
+  - `deleteEvent(Long id)`.
+  - `createEvent(Events event, String userEmail, Long partnerId)`.
 
 #### VolunteeringService
 Handles business logic for volunteering activities.
 - **Methods:**
-  - `getAllVolunteering()`: Retrieves all volunteering activities.
-  - `createVolunteering(Volunteering volunteering)`: Creates a new volunteering activity.
-  - `deleteVolunteering(Long id)`: Deletes a volunteering activity by ID.
-  - `deleteExpiredVolunteeringRecords()`: Deletes expired volunteering records.
-  - `joinEvent(Long eventId, Volunteering volunteering)`: Allows a user to join an event.
+  - `getAllVolunteering()`.
+  - `createVolunteering(Volunteering volunteering)`.
+  - `deleteVolunteering(Long id)`.
+  - `deleteExpiredVolunteeringRecords()`.
+  - `joinEvent(Long eventId, Volunteering volunteering)`.
 
 ### Repositories
 
