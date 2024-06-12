@@ -36,7 +36,7 @@ To set up and run the GreenThumb project locally, follow these steps:
 #### Setup Instructions
 1. **Clone the Repository**:
    ```sh
-   git clone https://github.com/your-username/GreenThumb.git
+   git clone https://github.com/Mohammad-Aker/GreenThumb
    ```
 2. **Configure the Database**:
    - Access the Google Cloud SQL instance and set up the database configurations in `application.properties`.
