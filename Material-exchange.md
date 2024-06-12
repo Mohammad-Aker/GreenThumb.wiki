@@ -85,9 +85,4 @@ The Material Exchange feature enables users to exchange gardening materials such
    - **GET `/GreenThumb/api/search`**
      - Searches resources, requests, and exchanges based on criteria.
 
-#### Example Use Cases
-- **Offering Resources**: Users can offer surplus gardening materials.
-- **Requesting Resources**: Users can request specific materials needed.
-- **Material Exchange**: Facilitates the exchange of materials among users.
-- **Search and Filter**: Allows users to search and filter resources, requests, and exchanges.
 
