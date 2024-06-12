@@ -1,4 +1,4 @@
-## Event Coordination Feature
+### Core Feature: Event Coordination Feature
 
 ### Overview
 The Event Coordination feature manages the organization and participation of volunteers in various events. Ensuring smooth coordination and efficient management.
