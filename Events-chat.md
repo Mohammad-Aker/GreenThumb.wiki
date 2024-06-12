@@ -5,7 +5,7 @@ The Volunteer Coordination Group Chat feature facilitates efficient communicatio
 #### Components
 
 1. **Model: `Message`**
-  - Fields:
+ - Fields:
   - `eventName`: Name of the event.
   - `content`: Content of the message.
   - `sender`: The email of the sender, set from the authentication token.
