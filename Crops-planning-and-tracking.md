@@ -55,14 +55,9 @@ Handles pest detection using an external API.
 
 #### CropRepository
 Provides CRUD operations for the `Crop` entity.
-- **Methods:**
-  - CRUD operations.
 
 #### CropsTrackingRepository
-Provides CRUD operations for the `CropsTracking` entity.
-- **Methods:**
-  - CRUD operations.
-  - Querying by user email.
+Provides CRUD operations and querying by user email for the `CropsTracking` entity.
 
 ### Controllers
 
