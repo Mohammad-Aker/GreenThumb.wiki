@@ -4,12 +4,12 @@
 GreenThumb is a platform designed to promote urban gardening, sustainable living, and community-driven food production. The project serves as a hub for individuals, communities, and organizations to collaborate, share knowledge, and access resources related to urban gardening and sustainable living practices.
 
 ### Core Features
-1. **Community Gardens**: Directory of community gardens with locations, available plots, and growing conditions, enabling users to join local gardening initiatives.
-2. **Crop Planning and Tracking**: Tools for planning and tracking gardening activities, including crop rotations, planting schedules, and harvest records.
-3. **Knowledge Sharing**: Library of gardening guides and tutorials contributed by experienced gardeners and organizations.
-4. **Material Exchange**: Platform for exchanging or sharing gardening resources like tools, seeds, compost, and surplus produce.
-5. **Volunteer Coordination**: Facilitates coordination of volunteers for garden maintenance, events, and workshops.
-6. **Local Partnership Integration**: Integrates with local nurseries, farms, and organizations to promote their products and events.
+1. **Community Gardens**: Directory with locations, plots, and growing conditions for local gardening initiatives.
+2. **Crop Planning and Tracking**: Tools for managing crop rotations, planting schedules, and harvest records.
+3. **Knowledge Sharing**: Library of gardening guides and tutorials from experienced gardeners and organizations.
+4. **Material Exchange**: Platform for exchanging or sharing tools, seeds, compost, and surplus produce.
+5. **Volunteer Coordination**: Facilitates volunteer coordination for garden maintenance, events, and workshops.
+6. **Local Partnership Integration**: Connects with local nurseries, farms, and organizations to promote their products and events.
 
 ### Project Architecture
 The GreenThumb project follows a modular architecture, ensuring scalability and maintainability. The main components include:
