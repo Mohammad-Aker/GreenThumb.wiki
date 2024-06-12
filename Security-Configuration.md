@@ -1,4 +1,4 @@
-## Security Configuration for GreenThumb Project
+### Security Configuration for GreenThumb Project
 
 ### Overview
 This page provides detailed information about the security configuration of the GreenThumb project, focusing on the components and configurations within the `security.config` package.
