@@ -4,12 +4,12 @@
 GreenThumb is a platform designed to promote urban gardening, sustainable living, and community-driven food production. The project serves as a hub for individuals, communities, and organizations to collaborate, share knowledge, and access resources related to urban gardening and sustainable living practices.
 
 ### Core Features
-1. **Community Gardens**: A directory of community gardens, including their locations, available plots, and specific growing conditions (sunlight, soil type, etc.), allowing users to find and join local gardening initiatives.
-2. **Crop Planning and Tracking**: Users can plan and track their gardening activities, including crop rotations, planting schedules, and harvest records, enabling data-driven decision-making and resource optimization.
-3. **Knowledge Sharing**: A curated library of gardening guides, tutorials, and best practices, contributed by experienced gardeners and organizations, fostering knowledge sharing within the community.
-4. **Material Exchange**: A platform for users to exchange or share gardening resources, such as tools, seeds, compost, and surplus produce, reducing waste.
-5. **Volunteer Coordination**: Coordinating volunteers for community garden maintenance, events, and educational workshops, facilitating community collaboration.
-6. **Local Partnership Integration**: Integration with local nurseries, farms, and organizations to promote their products, services, and events.
+1. **Community Gardens**: Directory of community gardens with locations, available plots, and growing conditions, enabling users to join local gardening initiatives.
+2. **Crop Planning and Tracking**: Tools for planning and tracking gardening activities, including crop rotations, planting schedules, and harvest records.
+3. **Knowledge Sharing**: Library of gardening guides and tutorials contributed by experienced gardeners and organizations.
+4. **Material Exchange**: Platform for exchanging or sharing gardening resources like tools, seeds, compost, and surplus produce.
+5. **Volunteer Coordination**: Facilitates coordination of volunteers for garden maintenance, events, and workshops.
+6. **Local Partnership Integration**: Integrates with local nurseries, farms, and organizations to promote their products and events.
 
 ### Project Architecture
 The GreenThumb project follows a modular architecture, ensuring scalability and maintainability. The main components include:
