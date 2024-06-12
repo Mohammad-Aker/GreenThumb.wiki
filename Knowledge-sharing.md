@@ -75,4 +75,3 @@ The Knowledge Sharing feature provides a curated library of gardening guides, tu
 - **Rating and Reporting**: Users can rate the resources they use, helping others identify high-quality content. They can also report inappropriate or inaccurate resources.
 - **Searching and Filtering**: Users can search for resources by title, sort them by various criteria, and filter them based on tags, categories, and ratings.
 
-By utilizing these components, the Knowledge Sharing feature provides a comprehensive solution for contributing and accessing valuable gardening knowledge, fostering a collaborative and informed community.
