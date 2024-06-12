@@ -1,5 +1,3 @@
-### Core Feature: Crop Planning and Tracking
-
 #### Overview
 The Crop Planning and Tracking feature enables users to plan and track their gardening activities, including crop rotations, planting schedules, and harvest records. This feature ensures that users can efficiently manage their gardening activities and make data-driven decisions, providing a comprehensive solution for managing gardening activities, helping users to achieve better gardening outcomes and maintain efficient gardening practices.
 
