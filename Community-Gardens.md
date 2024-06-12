@@ -29,17 +29,17 @@ Represents crops grown in community gardens.
 ### Services
 
 #### CommunityGardenService
-Handles business logic for community gardens.
+Handles business logic for community gardens that is explained in details in the controllers section.
 - **Methods:**
-  - `getAllGardens()`: Retrieves all approved community gardens.
-  - `getGardenById(Long id)`: Retrieves a community garden by ID.
-  - `createGarden(CommunityGarden garden)`: Creates a new community garden.
-  - `updateGarden(Long id, CommunityGarden details)`: Updates a garden.
-  - `deleteGarden(Long id)`: Deletes a garden by ID.
-  - `approveGarden(Long id)`: Approves a community garden.
-  - `rejectGarden(Long id)`: Rejects a community garden.
-  - `joinGarden(Long gardenId, UserCommunityGarden userGarden)`: Joins a community garden.
-  - `leaveGarden(Long gardenId, String userEmail)`: Leaves a community garden.
+  - `getAllGardens()`.
+  - `getGardenById(Long id)`.
+  - `createGarden(CommunityGarden garden)`.
+  - `updateGarden(Long id, CommunityGarden details)`.
+  - `deleteGarden(Long id)`.
+  - `approveGarden(Long id)`.
+  - `rejectGarden(Long id)`.
+  - `joinGarden(Long gardenId, UserCommunityGarden userGarden)`.
+  - `leaveGarden(Long gardenId, String userEmail)`.
 
 #### CropCommunityGardenService
 Manages crops within community gardens.
