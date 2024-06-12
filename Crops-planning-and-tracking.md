@@ -67,8 +67,3 @@ The Crop Planning and Tracking feature enables users to plan and track their gar
    - Getting harvested quantities by user.
    This controller interacts with the `CropsTrackingService` to process these requests.
 
-#### Example Use Cases
-- **Scheduling Planting**: Users can schedule planting dates for their crops, ensuring optimal planting times based on their gardening plan.
-- **Recording Harvests**: Users can record actual harvest dates and quantities, allowing them to track their gardening productivity and yield.
-- **Crop Rotations**: Users can manage crop rotations to maintain soil health and optimize their gardening practices.
-- **Weather and Soil Data Integration**: External API integrations provide users with relevant weather and soil data to make informed decisions about planting and harvesting.
