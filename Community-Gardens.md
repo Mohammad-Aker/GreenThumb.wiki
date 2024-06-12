@@ -44,7 +44,7 @@ Handles business logic for community gardens that is explained in details in the
 #### CropCommunityGardenService
 Manages crops within community gardens.
 - **Methods:**
-  - `updatePlotNumber(Long id, boolean plotNumber)`: Updates plot number.
+  - `updatePlotNumber(Long id, boolean plotNumber)`.
 
 ### Repositories
 
