@@ -1,5 +1,3 @@
-### Core Feature: Knowledge Sharing
-
 #### Overview
 The Knowledge Sharing feature provides a curated library of gardening guides, tutorials, and best practices. This feature fosters knowledge sharing within the community by allowing users to contribute and access valuable gardening resources.
 
@@ -70,8 +68,4 @@ The Knowledge Sharing feature provides a curated library of gardening guides, tu
    - Retrieving reported resources.
    - Clearing all reports.
 
-#### Example Use Cases
-- **Uploading Resources**: Users can upload gardening guides, tutorials, and other resources, which are categorized and tagged for easy access.
-- **Rating and Reporting**: Users can rate the resources they use, helping others identify high-quality content. They can also report inappropriate or inaccurate resources.
-- **Searching and Filtering**: Users can search for resources by title, sort them by various criteria, and filter them based on tags, categories, and ratings.
 
