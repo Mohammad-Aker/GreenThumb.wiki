@@ -56,4 +56,8 @@ The API is fully documented using Postman. You can access the API documentation 
 ### Demo
 Click on the following link to watch the demo video [link].
 
+
+### UML Diagram
+![GreenThumb1](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/0e89a91d-ef90-4a75-b5ad-0b6c672dc243)
+
 For more detailed information, please explore the other sections of our wiki. Thank you for contributing to GreenThumb and helping us promote sustainable urban gardening practices!
