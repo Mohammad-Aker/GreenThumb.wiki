@@ -97,8 +97,7 @@ Click on the following link to watch the demo video <a href="Demo Link">🚀 Vie
 
 ### UML Diagram
 ![GreenThumb1](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/2789dce3-5244-41cb-b8b8-4693cab7d6d5)
-
-
+For better resolution, download the draw.io file <a href="[Demo Link](https://drive.google.com/file/d/1qY6CHU7LW_4bbohulh888YYd0WM7cZ4e/view?usp=sharing)">Click here!</a>
 
 
 <div align="center">
