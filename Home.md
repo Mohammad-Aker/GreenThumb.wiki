@@ -1,6 +1,4 @@
 <br>
-<br>
-
 ## Welcome to the GreenThumb Project Wiki
 
 ### Overview
@@ -72,4 +70,8 @@ Click on the following link to watch the demo video [link].
 <div align="center">
 The system focuses on CommunityGardens, which have a location, description, and status. Users can join gardens and have roles within them. Gardens can have Crops, which are tracked by plantings and harvests. Events and Partners are associated with Volunteering opportunities. Users can also exchange Materials, such as seeds or tools, through requests and exchanges. KnowledgeResources provide educational content and can be rated by Users.
 </div>
+
+<br>
+<br>
+<br>
 For more detailed information, please explore the other sections of our wiki. Thank you for contributing to GreenThumb and helping us promote sustainable urban gardening practices!
