@@ -28,7 +28,8 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 
 ### File Structure
 
-![Screenshot 2024-06-14 190734](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/629626ed-e296-4694-a40f-880cec9fce9f)
+![rsz_screenshot_2024-06-14_190734](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/327f22e0-2f38-4852-a2e3-1e5dc82e139b)
+
 
 1. **Root Directory**:
     - `pom.xml`: The Maven Project Object Model file, which includes project dependencies, plugins, and build configurations.
