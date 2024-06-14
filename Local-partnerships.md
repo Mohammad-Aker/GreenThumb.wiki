@@ -1,5 +1,3 @@
-### Core Feature: Local Partnerships Feature
-
 ### Overview
 The Local Partnerships feature manages collaborations with local nurseries, farms, and organizations, allowing them to promote their products, services, and events within the GreenThumb platform.
 
