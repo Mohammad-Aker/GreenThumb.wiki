@@ -5,6 +5,8 @@
 ### Overview
 GreenThumb is a platform designed to promote urban gardening, sustainable living, and community-driven food production. The project serves as a hub for individuals, communities, and organizations to collaborate, share knowledge, and access resources related to urban gardening and sustainable living practices.
 
+<br>
+
 ### Core Features
 1. **Community Gardens**: Directory with locations, plots, and growing conditions for local gardening initiatives.
 2. **Crop Planning and Tracking**: Tools for managing crop rotations, planting schedules, and harvest records.
@@ -12,6 +14,8 @@ GreenThumb is a platform designed to promote urban gardening, sustainable living
 4. **Material Exchange**: Platform for exchanging or sharing tools, seeds, compost, and surplus produce.
 5. **Volunteer Coordination**: Facilitates volunteer coordination for garden maintenance, events, and workshops.
 6. **Local Partnership Integration**: Connects with local nurseries, farms, and organizations to promote their products and events.
+
+<br>
 
 ### Project Architecture
 The GreenThumb project follows a modular architecture, ensuring scalability and maintainability. The main components include:
@@ -21,10 +25,14 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 - **Message Broker**: **RabbitMQ** is used for handling the chatting system between representatives and volunteers.
 - **External APIs**: Integration with external APIs to provide additional data, such as weather information and soil analysis.
 
+<br>
+
 ### Motivation for Choices
 - **Spring Boot**: Chosen for its simplicity, speed of development, and extensive ecosystem, making it ideal for building scalable web applications.
 - **RabbitMQ**: Selected for its reliability and ease of integrating asynchronous messaging, which is crucial for the real-time chat functionality.
 - **Google Cloud SQL**: Provides a managed, reliable, and scalable relational database service, making it suitable for team collaboration and data sharing.
+
+<br>
 
 ### File Structure
 
@@ -65,9 +73,13 @@ This structure ensures a clear separation of concerns, making the project modula
 ### API Documentation
 The API is fully documented using Postman. You can access the API documentation by navigating to [link] once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
 
+<br>
+
 ### Demo
 Click on the following link to watch the demo video [link].
 
+
+<br>
 
 ### UML Diagram
 ![GreenThumb1](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/2789dce3-5244-41cb-b8b8-4693cab7d6d5)
