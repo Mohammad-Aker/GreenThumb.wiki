@@ -50,6 +50,7 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 
 **Note**: Each directory is further divided into subdirectories for each feature of the application, furthermore each subdirectory contains specific classes to that feature, as shown in the figure below.
 
+![rsz_22](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/f8df57f0-c23e-4fc3-98fd-cbf787fd58c6)
 
 3. **src/main/resources**:
     - `application.properties`: Configuration file for the Spring Boot application, including database connections, server settings, RabbitMQ setup and other properties.
