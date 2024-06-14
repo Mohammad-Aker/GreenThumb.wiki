@@ -65,15 +65,15 @@ Data access for `CropCommunityGarden` entity using CRUD operations.
 #### CommunityGardenController
 Handles HTTP requests for community gardens.
 - **Endpoints:**
-  - `GET /GreenThumb/api/community-gardens`: Retrieves all approved community gardens.
-  - `GET /GreenThumb/api/community-gardens/{id}`: Retrieves a specific garden by ID.
-  - `POST /GreenThumb/api/community-gardens`: Creates a new community garden.
-  - `PUT /GreenThumb/api/community-gardens/{id}`: Updates a community garden.
-  - `DELETE /GreenThumb/api/community-gardens/{id}`: Deletes a community garden.
-  - `PUT /GreenThumb/api/community-gardens/{id}/approve`: Approves a community garden.
-  - `PUT /GreenThumb/api/community-gardens/{id}/reject`: Rejects a community garden.
-  - `POST /GreenThumb/api/community-gardens/{gardenId}/join`: Joins a community garden.
-  - `DELETE /GreenThumb/api/community-gardens/{gardenId}/leave`: Leaves a community garden.
+  - `GET /GreenThumb/api/community-gardens/get-all`: Retrieves all approved community gardens.
+  - `GET /GreenThumb/api/community-gardens/:id`: Retrieves a specific garden by ID.
+  - `POST /GreenThumb/api/community-gardens/create`: Creates a new community garden.
+  - `PUT /GreenThumb/api/community-gardens/:id`: Updates a community garden.
+  - `DELETE /GreenThumb/api/community-gardens/:id`: Deletes a community garden.
+  - `PATCH /GreenThumb/api/community-gardens/approve/:id`: Approves a community garden.
+  - `PATCH /GreenThumb/api/community-gardens/reject/:id`: Rejects a community garden.
+  - `POST /GreenThumb/api/community-gardens/join/{gardenId}`: Joins a community garden.
+  - `DELETE /GreenThumb/api/community-gardens/leave/{gardenId}`: Leaves a community garden.
 
 #### CropCommunityGardenController
 Handles HTTP requests for crops in community gardens.
