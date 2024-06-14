@@ -70,6 +70,8 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 
 This structure ensures a clear separation of concerns, making the project modular, maintainable, and scalable. Each directory has a specific role, aligning with Java and Spring Boot development best practices, and is further divided into subdirectories for each feature of the application, promoting better organization and easier management of the codebase. 
 
+<br>
+
 ### API Documentation
 The API is fully documented using Postman. You can access the API documentation by navigating to [link] once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
 
