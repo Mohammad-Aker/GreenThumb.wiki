@@ -7,8 +7,11 @@ GreenThumb is a platform designed to promote urban gardening, sustainable living
 <br>
 
 It's designed using Spring boot framework which offers benefits by simplifying the development process and reducing the time to deployment. Its capability to auto-configure itself based on included dependencies eliminates much of the manual configuration and boilerplate code typically associated with setting up Spring applications. This means you can focus more on developing features rather than wrestling with infrastructure. Spring Boot's embedded server capabilities allow for easy testing and deployment, ensuring that the application can be run anywhere without the need for external server configuration. Additionally, Spring Boot integrates with a vast ecosystem of Spring libraries for security, data access, and messaging, making it a robust choice for building scalable, secure, and maintainable applications.
+
 <br>
+
 A well-suited architecture style for Spring Boot applications is Layered architecture, due to its emphasis on separation of concerns, which aligns perfectly with Spring Boot’s design principles. By structuring an application into distinct layers: controllers, services, repositories, and models, each with its specific responsibility, Spring Boot leverages its strengths in dependency injection and auto-configuration to facilitate clear, maintainable code management. This approach not only simplifies development by allowing developers to focus on business logic without being bogged down by boilerplate code, but it also enhances scalability and testability.Layers can be independently developed, tested, and scaled, making the architecture ideal for applications where different teams may work on different aspects of the system.
+
 <br>
 
 ### Core Features
