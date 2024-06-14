@@ -28,7 +28,7 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 
 ### File Structure
 
-![rsz_screenshot_2024-06-14_190734](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/327f22e0-2f38-4852-a2e3-1e5dc82e139b)
+> > > ![rsz_screenshot_2024-06-14_190734](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/327f22e0-2f38-4852-a2e3-1e5dc82e139b)
 
 
 1. **Root Directory**:
