@@ -27,6 +27,9 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 - **Google Cloud SQL**: Provides a managed, reliable, and scalable relational database service, making it suitable for team collaboration and data sharing.
 
 ### File Structure
+--- 
+![Screenshot 2024-06-14 190734](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/629626ed-e296-4694-a40f-880cec9fce9f)
+---
 1. **Root Directory**:
     - `pom.xml`: The Maven Project Object Model file, which includes project dependencies, plugins, and build configurations.
     - `.gitignore`: Specifies files and directories that should be ignored by Git.
@@ -44,8 +47,10 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
     - **Views**: Contains classes for seperating the views depending on the authentication of the user.
     - **GtApplication**: Contains the main entry point for the Spring Boot application.
 
-**Note**: Each directory is further divided into subdirectories for each feature of the application, furthermore each subdirectory contains specific classes to that feature.
-
+**Note**: Each directory is further divided into subdirectories for each feature of the application, furthermore each subdirectory contains specific classes to that feature, as shown in the figure below.
+---
+![2](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/a8d3b79b-1730-4a92-91b2-39c4ca00677e)
+---
 3. **src/main/resources**:
     - `application.properties`: Configuration file for the Spring Boot application, including database connections, server settings, RabbitMQ setup and other properties.
 
