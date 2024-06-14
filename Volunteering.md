@@ -14,6 +14,8 @@ Represents a volunteer activity associated with an event.
   - `startDate`, `endDate`: Activity dates.
   - `notes`: Additional notes.
 
+### Services
+
 #### VolunteeringService
 Handles business logic for volunteering activities.
 - **Methods:**
