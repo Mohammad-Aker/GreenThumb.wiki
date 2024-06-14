@@ -55,7 +55,7 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 5. **target**: This directory is used by Maven to store compiled bytecode and build artifacts.
 
 6. **Images and Miscellaneous Files**:
-    - `1.jpg`, `2.jpg`: Image files, which are used for documentation in the README file.
+    - 1.jpg, 2.jpg: Image files, which are used for documentation in the README file.
 
 This structure ensures a clear separation of concerns, making the project modular, maintainable, and scalable. Each directory has a specific role, aligning with Java and Spring Boot development best practices, and is further divided into subdirectories for each feature of the application, promoting better organization and easier management of the codebase. 
 
