@@ -65,7 +65,8 @@ A well-suited architecture style for Spring Boot applications is Layered archite
     - **Views**: Contains classes for seperating the views depending on the authentication of the user.
     - **GtApplication**: Contains the main entry point for the Spring Boot application.
 
-**Note**: Each directory is further divided into subdirectories for each feature of the application, furthermore each subdirectory contains specific classes to that feature, as shown in the figure below.
+   **Note**: Each directory is further divided into subdirectories for each feature of the application, furthermore each subdirectory contains specific 
+   classes to that feature, as shown in _figure(2)_.
 
 ![rsz_22](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/f8df57f0-c23e-4fc3-98fd-cbf787fd58c6)
 
