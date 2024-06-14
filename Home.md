@@ -17,6 +17,13 @@ GreenThumb is a platform designed to promote urban gardening, sustainable living
 6. **Local Partnership Integration**: Connects with local nurseries, farms, and organizations to promote their products and events.
 
 <br>
+### AdditionalFeatures
+1. **Chat system**: two-way and real-time communication between volunteers and coordinators empowers seamless collaboration.
+Volunteers have access to dedicated groups within each event they're involved in, fostering efficient teamwork.
+2. **External APIs**: Used to enhance data collection.
+3. **Docker**: Simplifies software deployment by packaging applications into portable containers.
+
+<br>
 
 ### Project Architecture
 The GreenThumb project follows a modular architecture, ensuring scalability and maintainability. The main components include:
