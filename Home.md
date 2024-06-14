@@ -45,7 +45,8 @@ A well-suited architecture style for Spring Boot applications is Layered archite
 
 ### File Structure
 &nbsp; &nbsp; 
-![rsz_screenshot_2024-06-14_190734](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/327f22e0-2f38-4852-a2e3-1e5dc82e139b) 
+![image](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/9d3d3756-b77a-417c-9525-00b12ab6b03e)
+
 
 
 1. **Root Directory**:
@@ -68,7 +69,6 @@ A well-suited architecture style for Spring Boot applications is Layered archite
    **Note**: Each directory is further divided into subdirectories for each feature of the application, furthermore each subdirectory contains specific 
    classes to that feature, as shown in _figure(2)_.
 
-![rsz_22](https://github.com/Mohammad-Aker/GreenThumb/assets/119795906/f8df57f0-c23e-4fc3-98fd-cbf787fd58c6)
 
 3. **src/main/resources**:
     - `application.properties`: Configuration file for the Spring Boot application, including database connections, server settings, RabbitMQ setup and other properties.
