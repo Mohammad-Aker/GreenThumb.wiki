@@ -27,29 +27,6 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 ### Usage Guide
 To set up and run the GreenThumb project locally, follow these steps:
 
-#### Prerequisites
-- Java 11 or higher
-- Maven
-- Access to the configured Google Cloud SQL instance
-- RabbitMQ
-
-#### Setup Instructions
-1. **Clone the Repository**:
-   ```sh
-   git clone https://github.com/Mohammad-Aker/GreenThumb
-   ```
-2. **Configure the Database**:
-   - Access the Google Cloud SQL instance and set up the database configurations in `application.properties`.
-
-3. **Run the Backend**:
-   ```sh
-   mvn spring-boot:run
-   ```
-
-4. **Setup RabbitMQ**:
-   - Ensure RabbitMQ server is running.
-   - Configure RabbitMQ settings in `application.properties`.
-
 ### API Documentation
 The API is fully documented using Postman. You can access the API documentation by navigating to [link] once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
 
