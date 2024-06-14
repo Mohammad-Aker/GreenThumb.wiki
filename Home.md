@@ -37,8 +37,7 @@ A well-suited architecture style for Spring Boot applications is Layered archite
 
 <br>
 
-### Motivation for Choices
-- **Spring Boot**: Chosen for its simplicity, speed of development, and extensive ecosystem, making it ideal for building scalable web applications.
+### Motivation for other Choices
 - **RabbitMQ**: Selected for its reliability and ease of integrating asynchronous messaging, which is crucial for the real-time chat functionality.
 - **Google Cloud SQL**: Provides a managed, reliable, and scalable relational database service, making it suitable for team collaboration and data sharing.
 
