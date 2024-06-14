@@ -1,5 +1,3 @@
-## Exception Handling
-
 ### Overview
 The exception handling mechanism in GreenThumb ensures that errors are managed gracefully, providing meaningful messages to the users and maintaining the stability of the application. It ensure robust error management across the GreenThumb application. Each specific exception class provides a clear indication of what went wrong, and the global exception handler ensures that these exceptions are handled uniformly, providing consistent feedback to the users and developers.
 
