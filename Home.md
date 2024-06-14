@@ -36,7 +36,9 @@ Click on the following link to watch the demo video [link].
 <br>
 <br>
 ### UML Diagram
-![GreenThumb1](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/0e89a91d-ef90-4a75-b5ad-0b6c672dc243)
+![GreenThumb1](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/2789dce3-5244-41cb-b8b8-4693cab7d6d5)
+
+
 <br>
 <div align="center">
 The system focuses on CommunityGardens, which have a location, description, and status. Users can join gardens and have roles within them. Gardens can have Crops, which are tracked by plantings and harvests. Events and Partners are associated with Volunteering opportunities. Users can also exchange Materials, such as seeds or tools, through requests and exchanges. KnowledgeResources provide educational content and can be rated by Users.
