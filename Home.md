@@ -50,8 +50,6 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 3. **src/main/resources**:
     - `application.properties`: Configuration file for the Spring Boot application, including database connections, server settings, RabbitMQ setup and other properties.
 
-4. **src/test**: Typically contains unit and integration tests, but it's currently empty.
-
 5. **target**: This directory is used by Maven to store compiled bytecode and build artifacts.
 
 6. **Images and Miscellaneous Files**:
