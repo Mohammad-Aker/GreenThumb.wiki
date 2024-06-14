@@ -61,27 +61,27 @@ Provides CRUD operations for `Exchange`.
 #### ResourceController
 Handles HTTP requests related to resources.
 - **Endpoints:**
-  - **GET `/GreenThumb/api/resources`**: Retrieves all resources or resources by type.
-  - **POST `/GreenThumb/api/resources`**: Creates a new resource.
-  - **PATCH `/GreenThumb/api/resources/{id}`**: Updates an existing resource.
-  - **DELETE `/GreenThumb/api/resources/{id}`**: Deletes a resource.
+  - **GET `/GreenThumb/api/materials`**: Retrieves all materials or materials by type.
+  - **POST `/GreenThumb/api/materials/create`**: Creates a new material.
+  - **PATCH `/GreenThumb/api/materials/{id}`**: Updates an existing material.
+  - **DELETE `/GreenThumb/api/materials/{id}`**: Deletes a material.--------------------
 
 #### ResourceRequestController
 Handles HTTP requests related to resource requests.
 - **Endpoints:**
-  - **GET `/GreenThumb/api/requests`**: Retrieves all requests by user email.
-  - **POST `/GreenThumb/api/requests`**: Creates a new resource request.
-  - **GET `/GreenThumb/api/requests/{id}`**: Retrieves a resource request by ID.
+  - **GET `/GreenThumb/api/requests/get-all`**: Retrieves all requests by user email.------------
+  - **POST `/GreenThumb/api/requests/create`**: Creates a new material request.
+  - **GET `/GreenThumb/api/requests/{id}`**: Retrieves a material request by ID.
   - **PATCH `/GreenThumb/api/requests/{id}`**: Updates an existing request.
   - **DELETE `/GreenThumb/api/requests/{id}`**: Deletes a request.
 
 #### ExchangeController
 Handles HTTP requests related to exchanges.
 - **Endpoints:**
-  - **GET `/GreenThumb/api/exchanges`**: Retrieves all exchanges.
-  - **POST `/GreenThumb/api/exchanges`**: Creates a new exchange.
+  - **GET `/GreenThumb/api/exchanges/get-all`**: Retrieves all exchanges.
+  - **POST `/GreenThumb/api/exchanges/create`**: Creates a new exchange.
   - **GET `/GreenThumb/api/exchanges/{id}`**: Retrieves exchange details by ID.
-  - **PUT `/GreenThumb/api/exchanges/{id}`**: Updates an existing exchange.
+  - **PATCH `/GreenThumb/api/exchanges/{id}`**: Updates an existing exchange.
 
 #### SearchController
 Handles HTTP requests for searching resources, requests, and exchanges.
