@@ -23,9 +23,7 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 - **Spring Boot**: Chosen for its simplicity, speed of development, and extensive ecosystem, making it ideal for building scalable web applications.
 - **RabbitMQ**: Selected for its reliability and ease of integrating asynchronous messaging, which is crucial for the real-time chat functionality.
 - **Google Cloud SQL**: Provides a managed, reliable, and scalable relational database service, making it suitable for team collaboration and data sharing.
-  
-### Usage Guide
-To set up and run the GreenThumb project locally, follow these steps:
+ 
 
 ### API Documentation
 The API is fully documented using Postman. You can access the API documentation by navigating to [link] once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
@@ -33,10 +31,13 @@ The API is fully documented using Postman. You can access the API documentation 
 ### Demo
 Click on the following link to watch the demo video [link].
 
+<br>
+<br>
 ### UML Diagram
 ![GreenThumb1](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/2789dce3-5244-41cb-b8b8-4693cab7d6d5)
 
 
+<br>
 <div align="center">
 The system focuses on CommunityGardens, which have a location, description, and status. Users can join gardens and have roles within them. Gardens can have Crops, which are tracked by plantings and harvests. Events and Partners are associated with Volunteering opportunities. Users can also exchange Materials, such as seeds or tools, through requests and exchanges. KnowledgeResources provide educational content and can be rated by Users.
 </div>
