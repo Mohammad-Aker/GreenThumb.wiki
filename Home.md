@@ -33,6 +33,7 @@ Click on the following link to watch the demo video [link].
 
 <br>
 <br>
+<br>
 ### UML Diagram
 ![GreenThumb1](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/2789dce3-5244-41cb-b8b8-4693cab7d6d5)
 
