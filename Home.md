@@ -45,7 +45,8 @@ A well-suited architecture style for Spring Boot applications is Layered archite
 
 ### File Structure
 &nbsp; &nbsp; 
-![image](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/9d3d3756-b77a-417c-9525-00b12ab6b03e)
+![image](https://github.com/Mohammad-Aker/GreenThumb/assets/137376240/71ed1ab6-f3d8-427e-9011-f2fc92aab098)
+
 
 
 
