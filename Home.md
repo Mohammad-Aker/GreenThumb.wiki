@@ -22,7 +22,6 @@ GreenThumb is a platform designed to promote urban gardening, sustainable living
 1. **Chat system**: two-way and real-time communication between volunteers and coordinators empowers seamless collaboration.
 Volunteers have access to dedicated groups within each event they're involved in, fostering efficient teamwork.
 2. **External APIs**: Used to enhance data collection.
-3. **Docker**: Simplifies software deployment by packaging applications into portable containers.
 
 <br>
 
