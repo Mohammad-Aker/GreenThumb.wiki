@@ -23,7 +23,38 @@ The GreenThumb project follows a modular architecture, ensuring scalability and 
 - **Spring Boot**: Chosen for its simplicity, speed of development, and extensive ecosystem, making it ideal for building scalable web applications.
 - **RabbitMQ**: Selected for its reliability and ease of integrating asynchronous messaging, which is crucial for the real-time chat functionality.
 - **Google Cloud SQL**: Provides a managed, reliable, and scalable relational database service, making it suitable for team collaboration and data sharing.
- 
+
+### File Structure
+1. **Root Directory**:
+    - `pom.xml`: The Maven Project Object Model file, which includes project dependencies, plugins, and build configurations.
+    - `.gitignore`: Specifies files and directories that should be ignored by Git.
+    - `README.md`: An overview and instructions for the project.
+    - `.idea`, `.mvn`, `mvnw`, `mvnw.cmd`,`GT.iml`: These files are associated with the IDE (IntelliJ IDEA) and Maven wrapper for project configuration.
+
+2. **src/main/java/com/GreenThumb/GT**:
+    - **controllers**: Contains the REST controllers that are responsible for managing incoming requests and responses.
+    - **DTO**: Contains Data Transfer Objects used for transferring data between layers of the application.
+    - **exceptions**: Contains custom exception handling classes.
+    - **models**: Contains Entity classes representing the data model.
+    - **repositories**: Contains Interfaces that are extending Spring Data JPA repositories, used for data access operations.
+    - **security.config**: Contains configuration classes for security and RabbitMQ setup.
+    - **services**: Contains service classes that are responsible for the business logic.
+    - **Views**: Contains classes for seperating the views depending on the authentication of the user.
+    - **GtApplication**: Contains the main entry point for the Spring Boot application.
+
+**Note**: Each directory is further divided into subdirectories for each feature of the application, furthermore each subdirectory contains specific classes to that feature.
+
+3. **src/main/resources**:
+    - `application.properties`: Configuration file for the Spring Boot application, including database connections, server settings, RabbitMQ setup and other properties.
+
+4. **src/test**: Typically contains unit and integration tests, but it's currently empty.
+
+5. **target**: This directory is used by Maven to store compiled bytecode and build artifacts.
+
+6. **Images and Miscellaneous Files**:
+    - `1.jpg`, `2.jpg`: Image files, which are used for documentation in the README file.
+
+This structure ensures a clear separation of concerns, making the project modular, maintainable, and scalable. Each directory has a specific role, aligning with Java and Spring Boot development best practices, and is further divided into subdirectories for each feature of the application, promoting better organization and easier management of the codebase. 
 
 ### API Documentation
 The API is fully documented using Postman. You can access the API documentation by navigating to [link] once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
