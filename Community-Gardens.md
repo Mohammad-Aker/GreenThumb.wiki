@@ -28,8 +28,40 @@ Handles core authentication business logic.
   - `authenticate(AuthenticationPayload request)`: Validates credentials and generates JWT token for valid users.
 
 
-### Repositories
-## UserRepository
+## Repositories
+### UserRepository
 Data access for User entity using Spring Data JPA CRUD operations.
 - Includes custom method findByEmail() for authentication purposes
+
+
+## Controllers
+### AuthenticationController
+Handles authentication-related HTTP requests.
+- **Endpoints:**
+  - `POST /HopeConnect/api/auth/register`: Registers a new user
+  * Request Body: **RegisterPayload** (email, password, fullName, phoneNumber, role).
+  * Response: **AuthenticationResponse** (JWT token)
+  - `POST /HopeConnect/api/auth/authenticate`: Authenticates an existing user
+  * Request Body: **AuthenticationPayload** (email, password)
+  * Response: **AuthenticationResponse** (JWT token)
+
+
+### UserController
+Provides user information endpoints (requires authentication).
+- **Endpoints:**
+  - `GET /api/users/{email}/role`: Retrieves user's role
+  * Response: **Role** enum.
+  - `GET /api/users/{email}/location`: Retrieves user's geographic coordinates
+  * Response: **Map<String, Float>** with latitude/longitude
+  * Note: Uses external geocoding service to convert address
+
+## Security Configuration
+- The system uses Spring Security with:
+- Password encoding (BCrypt)
+- JWT token generation and validation
+- Role-based authorization
+- Stateless authentication
+
+## Payloads
+### RegisterPayload
 
