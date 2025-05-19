@@ -14,14 +14,14 @@ Represents a user entity in the system.
   - `role`: User role (Enum: Role)
   - `location`: Physical address (optional)
 
-###Role
+### Role
 Enum representing user roles in the system.
 - **Attributes:**
 ADMIN, USER, etc. (customizable based on requirements)
 
 
-##Services
-###AuthenticationService
+## Services
+### AuthenticationService
 Handles core authentication business logic.
 - **Methods:**
   - `register(RegisterPayload request)`: Creates new user account with encoded password and generates JWT token.
