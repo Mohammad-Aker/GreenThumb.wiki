@@ -1,81 +1,35 @@
 ### Overview
-The Community Gardens feature allows users to find and join local gardening initiatives. It provides a directory of community gardens, including locations, available plots, and specific growing conditions. Users can participate, track their contributions, and provide feedback.
+The Authentication feature provides secure user registration and login capabilities for the HopeConnect application. It implements JWT (JSON Web Token) based authentication to protect API endpoints and manage user sessions. The system handles user registration with role-based access control and validates credentials during login.
 
 ### Models
 
-#### CommunityGarden
-Represents a community garden entity.
+#### User
+Represents a user entity in the system.
 - **Attributes:**
-  - `id`: Unique identifier.
-  - `name`, `location`, `description`
-  - `availablePlots`, `establishmentYear`
-  - `socialMediaLinks`, `rulesAndRegulations`
-  - `status`
+  - `email`: Unique identifier and username (Primary Key).
+  - `userName`: Full name of the user (String)
+  - `email`: Unique email address used for login (String)
+  - `password`: Securely hashed password (String)
+  - `phoneNumber`: Contact number (String)
+  - `role`: User role (Enum: Role)
+  - `location`: Physical address (optional)
 
-#### UserCommunityGarden
-Tracks user participation in community gardens.
+###Role
+Enum representing user roles in the system.
 - **Attributes:**
-  - `id`: Unique identifier.
-  - `role`, `dateJoined`
-  - `status`, `contributionHours`, `feedback`
-  - `user`, `communityGarden`
+ADMIN, USER, etc. (customizable based on requirements)
 
-#### CropCommunityGarden
-Represents crops grown in community gardens.
-- **Attributes:**
-  - `id`: Unique identifier.
-  - `communityGarden`, `crop`
-  - `plotNumber`
 
-### Services
-
-#### CommunityGardenService
-Handles business logic for community gardens that is explained in details in the controllers section.
+##Services
+###AuthenticationService
+Handles core authentication business logic.
 - **Methods:**
-  - `getAllGardens()`.
-  - `getGardenById(Long id)`.
-  - `createGarden(CommunityGarden garden)`.
-  - `updateGarden(Long id, CommunityGarden details)`.
-  - `deleteGarden(Long id)`.
-  - `approveGarden(Long id)`.
-  - `rejectGarden(Long id)`.
-  - `joinGarden(Long gardenId, UserCommunityGarden userGarden)`.
-  - `leaveGarden(Long gardenId, String userEmail)`.
+  - `register(RegisterPayload request)`: Creates new user account with encoded password and generates JWT token.
+  - `authenticate(AuthenticationPayload request)`: Validates credentials and generates JWT token for valid users.
 
-#### CropCommunityGardenService
-Manages crops within community gardens.
-- **Methods:**
-  - `updatePlotNumber(Long id, boolean plotNumber)`.
 
 ### Repositories
+## UserRepository
+Data access for User entity using Spring Data JPA CRUD operations.
+- Includes custom method findByEmail() for authentication purposes
 
-#### CommunityGardenRepository
-Data access for `CommunityGarden` entity using CRUD operations.
-
-
-#### UserCommunityGardenRepository
-Data access for `UserCommunityGarden` entity using CRUD operations.
-
-#### CropCommunityGardenRepository
-Data access for `CropCommunityGarden` entity using CRUD operations.
-
-
-### Controllers
-
-#### CommunityGardenController
-Handles HTTP requests for community gardens.
-- **Endpoints:**
-  - `GET /GreenThumb/api/community-gardens/get-all`: Retrieves all approved community gardens.
-  - `GET /GreenThumb/api/community-gardens/:id`: Retrieves a specific garden by ID.
-  - `POST /GreenThumb/api/community-gardens/create`: Creates a new community garden.
-  - `PUT /GreenThumb/api/community-gardens/:id`: Updates a community garden.
-  - `DELETE /GreenThumb/api/community-gardens/:id`: Deletes a community garden.
-  - `PATCH /GreenThumb/api/community-gardens/approve/:id`: Approves a community garden.
-  - `PATCH /GreenThumb/api/community-gardens/reject/:id`: Rejects a community garden.
-  - `POST /GreenThumb/api/community-gardens/join/{gardenId}`: Joins a community garden.
-  - `DELETE /GreenThumb/api/community-gardens/leave/{gardenId}`: Leaves a community garden.
-
-#### CropCommunityGardenController
-Handles HTTP requests for crops in community gardens.
-- **Endpoints:**
-  - `PUT /api/cropCommunityGarden/{id}`: Updates the plot number for a crop in a community garden.
